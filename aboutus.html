@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stepping Into Green and Gold Future: Our Freshman Journey at FEU Roosevelt Marikina</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+</head>
+
+  <body class="about">
+    <div class="wrapper">
+      <div class="navbar">
+        <div class="nav-left">
+          <div class="menu-icon" id="menu-icon">
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+          <h1>Freshie’s Diaries</h1>
+        </div>
+
+        <div class="nav-right">
+
+          <a href="aboutus.html">About Us</a>
+        </div>
+      </div>
+
+
+      <div class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="highlights.html">Highlights</a></li>
+          <li><a href="session.html">Sessions</a></li>
+          <li><a href="hangouts.html">Hangouts</a></li>
+          <li><a href="reflection.html">Reflection</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          
+        </ul>
+      </div>
+      
+      <main class="page5">
+        <div class="image-container">
+            <img src="./images/chin.jpg" alt="Random nature image">
+            <div class="image-overlay">
+                <h3>Francine Heathers A. Cartel</h3>
+                <p>19, BSIT student from FEU Roosevelt Marikina Campus - 1st Year Section 5</p>
+            </div>
+        </div>
+        <div class="image-container">
+            <img src="./images/Sanchez_Daniela_B..jpg" alt="Random nature image">
+            <div class="image-overlay">
+                <h3>Daniela B. Sanchez</h3>
+                <p>18, BSIT student from FEU Roosevelt Marikina Campus - 1st Year Section 5</p>
+            </div>
+        </div>
+        <div class="image-container">
+            <img src="./images/klein.JPEG" alt="Random nature image">
+            <div class="image-overlay">
+                <h3>Lawrence Klein Dominique C. Ijan</h3>
+                <p>20, BSIT student from FEU Roosevelt Marikina Campus - 1st Year Section 5</p>
+            </div>
+        </div>
+        <div class="image-container">
+            <img src="./images/angelacutepic.jpeg" alt="Random nature image">
+            <div class="image-overlay">
+                <h3>Angela Kyle M. Gonzales</h3>
+                <p>19, BSIT student from FEU Roosevelt Marikina Campus - 1st Year Section 5</p>
+            </div>
+        </div>
+        <div class="image-container">
+            <img src="./images/caye.jpg" alt="Random nature image">
+            <div class="image-overlay">
+                <h3>Angel Cassandra Claire B. Ceniza</h3>
+                <p>18, BSIT student from FEU Roosevelt Marikina Campus - 1st Year Section 5</p>
+            </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>Freshie’s Diaries © 2025 FEU Roosevelt Tertiary Education</p>
+        <p>BS Information Technology</p>
+
+        <div class="social">
+          <a href="https://www.facebook.com/FEURooseveltMar" target="_blank" class="social-btn facebook"
+            title="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <a href="https://www.instagram.com/feurooseveltmar/?igsh=MXJkNnpwZHY0MjJzbA%3D%3D" target="_blank"
+            class="social-btn instagram" title="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="mailto:concerns_feurmarikina@feuroosevelt.edu.ph" class="social-btn email" title="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+
+          <a href="aboutus.html" class="social-btn top" title="Back to Top">
+            <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </footer>
+
+      <script>
+        const menuIcon = document.getElementById("menu-icon");
+        const sidebar = document.getElementById("sidebar");
+        const closeBtn = document.getElementById("close-btn");
+        const overlay = document.getElementById("overlay");
+
+        menuIcon.addEventListener("click", () => {
+          sidebar.classList.add("active");
+          overlay.classList.add("active");
+        });
+
+        closeBtn.addEventListener("click", () => {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+        });
+
+        overlay.addEventListener("click", () => {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+        });
+      </script>
+
+
+  </body>
+
+</html>

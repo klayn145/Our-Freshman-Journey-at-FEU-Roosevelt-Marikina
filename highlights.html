@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stepping Into Green and Gold Future: Our Freshman Journey at FEU Roosevelt Marikina</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+  <body class="about">
+    
+    <div class="wrapper">
+      <div class="navbar">
+        <div class="nav-left">
+          <div class="menu-icon" id="menu-icon">
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+          <h1>Freshie’s Diaries</h1>
+        </div>
+        <div class="nav-right">
+          <a href="aboutus.html">About Us</a>
+        </div>
+      </div>
+
+      
+      <div class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="highlights.html"><i class="fa-solid fa-star"></i> Highlights</a></li>
+          <li><a href="session.html"><i class="fa-solid fa-chalkboard-user"></i> Sessions</a></li>
+          <li><a href="hangouts.html"><i class="fa-solid fa-users"></i> Hangouts</a></li>
+          <li><a href="reflection.html"><i class="fa-solid fa-book-open"></i> Reflection</a></li>
+          <li><a href="journey.html"><i class="fa-solid fa-road"></i> Journey</a></li>
+          
+        </ul>
+      </div>
+
+      <div class="overlay" id="overlay"></div>
+
+      <main>
+        <section class="event-cards">
+          <div class="event-card" data-event="halloween">
+            <img src="./images/IMG_8310.webp" alt="Halloween Cosplay">
+            <h3>Halloween Cosplay</h3>
+          </div>
+          <div class="event-card" data-event="sinag">
+            <img src="./images/IMG_7749.webp" alt="Sinag Tamaraw">
+            <h3>Sinag Tamaraw</h3>
+          </div>
+        </section>
+
+       
+        <section class="event-gallery" id="halloween">
+          <h3>Halloween Cosplay</h3>
+          <div class="gallery">
+            <div class="gallery-item"><img src="./images/IMG_8310.webp" alt="Cosplay 1"></div>
+            <div class="gallery-item"><img src="./images/IMG_8407.webp" alt="Cosplay 2"></div>
+            <div class="gallery-item"><img src="./images/IMG_8345.webp" alt="Cosplay 3"></div>
+          </div>
+        </section>
+
+        <section class="event-gallery" id="sinag">
+          <h3>Sinag Tamaraw</h3>
+          <div class="gallery">
+            <div class="gallery-item"><img src="./images/sinagtam.jpeg" alt="Sinag 1"></div>
+            <div class="gallery-item"><img src="./images/IMG_7871.webp" alt="Sinag 2"></div>
+            <div class="gallery-item"><img src="./images/IMG_7749.webp" alt="Sinag 3"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>Freshie’s Diaries © 2025 FEU Roosevelt Tertiary Education</p>
+        <p>BS Information Technology</p>
+
+        <div class="social">
+          <a href="https://www.facebook.com/FEURooseveltMar" target="_blank" class="social-btn facebook"
+            title="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <a href="https://www.instagram.com/feurooseveltmar/?igsh=MXJkNnpwZHY0MjJzbA%3D%3D" target="_blank"
+            class="social-btn instagram" title="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="mailto:concerns_feurmarikina@feuroosevelt.edu.ph" class="social-btn email" title="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+
+          <a href="highlights.html" class="social-btn top" title="Back to Top">
+            <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </footer>
+
+
+      
+      <script>
+        const menuIcon = document.getElementById("menu-icon");
+        const sidebar = document.getElementById("sidebar");
+        const closeBtn = document.getElementById("close-btn");
+        const overlay = document.getElementById("overlay");
+
+        menuIcon.addEventListener("click", () => {
+          sidebar.classList.add("active");
+          overlay.classList.add("active");
+        });
+
+        closeBtn.addEventListener("click", () => {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+        });
+
+        overlay.addEventListener("click", () => {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+        });
+
+       
+        const cards = document.querySelectorAll(".event-card");
+        const galleries = document.querySelectorAll(".event-gallery");
+
+        cards.forEach(card => {
+          card.addEventListener("click", () => {
+            const targetId = card.getAttribute("data-event");
+            galleries.forEach(gallery => {
+              if (gallery.id === targetId) {
+               
+                gallery.classList.toggle("active");
+               
+                if (gallery.classList.contains("active")) {
+                  gallery.scrollIntoView({ behavior: "smooth" });
+                }
+              } else {
+                
+                gallery.classList.remove("active");
+              }
+            });
+          });
+        });
+        
+        const faders = document.querySelectorAll(".event-card");
+        const galleryItems = document.querySelectorAll(".gallery-item");
+
+        const appearOptions = {
+          threshold: 0.2
+        };
+
+        const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          });
+        }, appearOptions);
+
+        faders.forEach(fader => {
+          appearOnScroll.observe(fader);
+        });
+
+        galleryItems.forEach(item => {
+          appearOnScroll.observe(item);
+        });
+      </script>
+  </body>
+
+</html>

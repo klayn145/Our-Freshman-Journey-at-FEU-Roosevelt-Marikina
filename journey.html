@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stepping Into Green and Gold Future: Our Freshman Journey at FEU Roosevelt Marikina</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+</head>
+
+<body class="about">
+    <div class="wrapper">
+      <div class="navbar">
+        <div class="nav-left">
+          <div class="menu-icon" id="menu-icon">
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+          <h1>Freshie’s Diaries</h1>
+        </div>
+
+        <div class="nav-right">
+
+          <a href="aboutus.html">About Us</a>
+        </div>
+      </div>
+
+
+      <div class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="highlights.html"><i class="fa-solid fa-star"></i> Highlights</a></li>
+          <li><a href="session.html"><i class="fa-solid fa-chalkboard-user"></i> Sessions</a></li>
+          <li><a href="hangouts.html"><i class="fa-solid fa-users"></i> Hangouts</a></li>
+          <li><a href="reflection.html"><i class="fa-solid fa-book-open"></i> Reflection</a></li>
+          <li><a href="journey.html"><i class="fa-solid fa-road"></i> Journey</a></li>
+          
+        </ul>
+      </div>
+
+      <div class="overlay" id="overlay"></div>
+      <main>
+        <section id="journey">
+          <section class="four-rectangles-section">
+            <h2>Projects Outputs from our Other Subjects</h2>
+
+            <div class="rectangles-container" id="rectanglesContainer">
+
+              <div class="rect-card" data-desc="By creating our game for our finals was challenging but was very meaningful for us. We learned how important algorithms, and pseudocode are in building our game and working the game. There were times when we struggled with errors and bugs, but those moments taught us about our patience and how problem solving works. Finishing our game made us proud because it showed how much we improved in thinking logically, being creative, and not giving up. This project helped us to appreciate the process of our game development and gave us skills that we can use in our future tasks.">
+                <img src="./images/try.jpeg" alt="">
+              </div>
+
+              <div class="rect-card" data-desc=" We learned that the language of C++ through our coding activities taught us how to think logically and solve problems step by step. Even though it was challenging at first, the exercises helped us to become more patient and more confident in writing our codeS. The subject showed us that programming is not just about commands, but about developing discipline, analysis, and persistence in our skills, that can use in our future projects.
+">
+                <img src="./images/try2.jpeg" alt="">
+              </div>
+
+              <div class="rect-card" data-desc="During the capstone project of the fourth-year students, we joined them to see the work they had done. We tried out their projects and tested how everything worked. It was a chance for us to experience what they created, observe how it functioned, and understand the effort they put into their capstone.">
+                <img src="./images/IMG_3223.webp" alt="">
+              </div>
+
+              <div class="rect-card" data-desc="We learned that studying the system unit helped us understand how the internal parts of a computer works together. We learned the roles of each components like the CPU, RAM, storage, and motherboard, and how they affect our performances. The subject made us more confident in handling computers and gave us a deeper understanding of how technology works from the inside.
+">
+                <img src="./images/try3.jpeg" alt="">
+              </div>
+<div class="rect-card" data-desc="We learned that the persons of computing helped us to appreciate how modern technology started from their ideas and hard work. Their contributions inspired us to value their creativity, and determination. This topic made us realize that technology is not just machines but it is the result of those people who were determined to solve and create something new.">
+                <img src="./images/try4.jpeg" alt="">
+              </div>
+
+            </div>
+
+            <button class="scroll-btn left" id="scrollLeft">&#10094;</button>
+            <button class="scroll-btn right" id="scrollRight">&#10095;</button>
+          </section>
+
+
+          
+          <div class="rect-modal" id="rectModal">
+            <div class="rect-modal-content">
+
+              <span class="rect-close" id="closeRectModal">&times;</span>
+
+              <div class="rect-modal-inner">
+                <img id="modalRectImage" src="">
+                <div class="rect-modal-text" id="modalRectText"></div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+      </main>
+      <script>
+        const menuIcon = document.getElementById("menu-icon");
+        const sidebar = document.getElementById("sidebar");
+        const sidebarCloseBtn = document.getElementById("close-btn");
+        const overlay = document.getElementById("overlay");
+
+        menuIcon.addEventListener("click", () => {
+          sidebar.classList.add("active");
+          overlay.classList.add("active");
+        });
+
+        sidebarCloseBtn.addEventListener("click", () => {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+        });
+
+        overlay.addEventListener("click", () => {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+        });
+       
+        document.getElementById("scrollRight").onclick = () => {
+          document.getElementById("rectanglesContainer").scrollLeft += 300;
+        };
+
+        document.getElementById("scrollLeft").onclick = () => {
+          document.getElementById("rectanglesContainer").scrollLeft -= 300;
+        };
+
+       
+        const cards = document.querySelectorAll(".rect-card");
+        const modal = document.getElementById("rectModal");
+        const modalImg = document.getElementById("modalRectImage");
+        const modalText = document.getElementById("modalRectText");
+        const closeBtn = document.getElementById("closeRectModal");
+
+        cards.forEach(card => {
+          card.addEventListener("click", () => {
+            modalImg.src = card.querySelector("img").src;
+            modalText.textContent = card.getAttribute("data-desc");
+            modal.style.display = "flex";
+          });
+        });
+
+        closeBtn.addEventListener("click", () => {
+          modal.style.display = "none";
+        });
+
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) modal.style.display = "none";
+        });
+
+
+      </script>
+      <footer>
+        <p>Freshie’s Diaries © 2025 FEU Roosevelt Tertiary Education</p>
+        <p>BS Information Technology</p>
+
+        <div class="social">
+          <a href="https://www.facebook.com/FEURooseveltMar" target="_blank" class="social-btn facebook"
+            title="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <a href="https://www.instagram.com/feurooseveltmar/?igsh=MXJkNnpwZHY0MjJzbA%3D%3D" target="_blank"
+            class="social-btn instagram" title="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="mailto:concerns_feurmarikina@feuroosevelt.edu.ph" class="social-btn email" title="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+
+          <a href="journey.html" class="social-btn top" title="Back to Top">
+            <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </footer>
+  </body>
+
+</html>

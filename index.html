@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stepping Into Green and Gold Future: Our Freshman Journey at FEU Roosevelt Marikina</title>
+
+  
+  <link rel="stylesheet" href="style.css">
+
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  
+  <div class="navbar">
+    <div class="nav-left">
+      <div class="menu-icon" id="menu-icon">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <h1>Freshie’s Diaries</h1>
+    </div>
+
+    <div class="nav-right">
+      <a href="aboutus.html">About Us</a>
+    </div>
+  </div>
+
+  
+  <div class="sidebar" id="sidebar">
+    <button class="close-btn" id="close-btn">&times;</button>
+    <ul>
+      <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="highlights.html"><i class="fa-solid fa-star"></i> Highlights</a></li>
+      <li><a href="session.html"><i class="fa-solid fa-chalkboard-user"></i> Sessions</a></li>
+      <li><a href="hangouts.html"><i class="fa-solid fa-users"></i> Hangouts</a></li>
+      <li><a href="reflection.html"><i class="fa-solid fa-book-open"></i> Reflection</a></li>
+      <li><a href="journey.html"><i class="fa-solid fa-road"></i> Journey</a></li>
+    </ul>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  
+  <header class="head" id="home">
+    <h1>Stepping Into Green and Gold Future: Our Freshman Journey at FEU Roosevelt Marikina</h1>
+  </header>
+
+  
+  <section id="greetings" class="greetings">
+    <div class="greetings-text">
+      <h2>Greetings of Fortitude, Excellence, and Uprightness, Tamaraws!</h2>
+      <p>
+        This is our website dedicated to sharing our journey and story as FEU Tamaraw students
+        at the Marikina Campus. We're thrilled to have you join us on this adventure!
+      </p>
+    </div>
+
+    <div class="greetings-image">
+      <img src="./images/IMG_1899.HEIC" alt="FEU Roosevelt Campus">
+    </div>
+  </section>
+
+  
+  <section id="highlights">
+    <h2>Here Are the Fun Events We Joined During Our Freshman Year</h2>
+    <div class="events">
+      <div>
+        <img src="./images/IMG_8310.webp" alt="Halloween Cosplay">
+      </div>
+      <div>
+        <img src="./images/IMG_7749.webp" alt="Sinag Tamaraw">
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer>
+    <p>Freshie’s Diaries © 2025 FEU Roosevelt Tertiary Education</p>
+    <p>BS Information Technology</p>
+
+    <div class="social">
+      <a href="https://www.facebook.com/FEURooseveltMar" target="_blank" class="social-btn facebook" title="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+
+      <a href="https://www.instagram.com/feurooseveltmar/?igsh=MXJkNnpwZHY0MjJzbA%3D%3D" target="_blank"
+        class="social-btn instagram" title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="mailto:concerns_feurmarikina@feuroosevelt.edu.ph" class="social-btn email" title="Email">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+      <a href="index.html" class="social-btn top" title="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+
+
+ 
+  <script>
+    const menuIcon = document.getElementById("menu-icon");
+    const sidebar = document.getElementById("sidebar");
+    const closeBtn = document.getElementById("close-btn");
+    const overlay = document.getElementById("overlay");
+
+    menuIcon.addEventListener("click", () => {
+      sidebar.classList.add("active");
+      overlay.classList.add("active");
+    });
+
+    closeBtn.addEventListener("click", () => {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("active");
+    });
+
+    overlay.addEventListener("click", () => {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("active");
+    });
+  </script>
+
+</body>
+
+</html>
